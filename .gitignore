@@ -1,0 +1,24 @@
+# Maven编译输出目录
+target/
+
+# Java编译文件
+*.class
+
+# IDE相关文件
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse相关文件
+.classpath
+.project
+.settings/
+
+# VS Code相关文件
+.vscode/
+
+# 操作系统相关文件
+.DS_Store
+Thumbs.db
+
